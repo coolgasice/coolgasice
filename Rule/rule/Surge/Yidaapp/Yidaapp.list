@@ -1,10 +1,10 @@
 # NAME: Yidaapp
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-30 17:00:00
+# UPDATED: 2026-12-02 08:21:30
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 26
-# TOTAL: 32
+# DOMAIN-SUFFIX: 28
+# TOTAL: 34
 DOMAIN,api.img.iiisss.top
 DOMAIN,assets-cdn.jable.tv
 DOMAIN,cdn-front.qimao.com
@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,ax1x.com
 DOMAIN-SUFFIX,bixiange.me
 DOMAIN-SUFFIX,cool18.com
 DOMAIN-SUFFIX,czmanga.com
+DOMAIN-SUFFIX,duanju.one
 DOMAIN-SUFFIX,fmfm.pro
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,gyks.cf
@@ -36,4 +37,5 @@ DOMAIN-SUFFIX,onlinedown.net
 DOMAIN-SUFFIX,qqtf.com
 DOMAIN-SUFFIX,qy0.ru
 DOMAIN-SUFFIX,raw.githubusercontent.com
+DOMAIN-SUFFIX,tingyou8.vip
 DOMAIN-SUFFIX,twmanga.com

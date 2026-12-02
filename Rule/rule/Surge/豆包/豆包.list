@@ -1,10 +1,18 @@
 # NAME: 豆包
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-29 14:28:39
-# DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 10
+# TOTAL: 11
+DOMAIN,lf11-flow-developer-open-platform.doubaocdn.com
+DOMAIN-SUFFIX,123clouddrive.net
+DOMAIN-SUFFIX,cjjd14.com
+DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
-DOMAIN-SUFFIX,feishu.cn
+DOMAIN-SUFFIX,ldhy.click
 DOMAIN-SUFFIX,obriccloud.com
+DOMAIN-SUFFIX,qtaeixd.com
+DOMAIN-SUFFIX,sjxydc.com
 DOMAIN-SUFFIX,ugsdk.cn
+DOMAIN-SUFFIX,ydycdn.cn

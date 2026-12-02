@@ -1,20 +1,39 @@
 # NAME: 支付宝
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-30 17:00:00
-# DOMAIN: 4
-# DOMAIN-SUFFIX: 9
-# TOTAL: 13
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 7
+# DOMAIN-SUFFIX: 25
+# TOTAL: 32
+DOMAIN,ak-d.tripcdn.com
+DOMAIN,cdn.ynuf.aliapp.org
 DOMAIN,env-00jxgj3jy260.normal.cloudstatic.cn
-DOMAIN,g.alicdn.com
-DOMAIN,voucherprod-online.oss-cn-zhangjiakou.aliyuncs.com
+DOMAIN,q-xx.bstatic.com
+DOMAIN,s.click.tmall.com
+DOMAIN,static.geetest.com
 DOMAIN,xiaojinhe-cdn.iyoudui.cn
 DOMAIN-SUFFIX,10086.cn
+DOMAIN-SUFFIX,agoda.net
+DOMAIN-SUFFIX,alibabachengdun.com
+DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,alipay-eco.com
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipay.com.cn
 DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,bangdao-tech.com
+DOMAIN-SUFFIX,bidex.cn
 DOMAIN-SUFFIX,bvmlt.top
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,iyoudui.com
+DOMAIN-SUFFIX,lepudding.com
+DOMAIN-SUFFIX,marmot-cloud.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,pandaremit.com
+DOMAIN-SUFFIX,sgcc.com.cn
 DOMAIN-SUFFIX,smogflycloud.com
 DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,udeskcs.com
+DOMAIN-SUFFIX,udeskglobal.com
+DOMAIN-SUFFIX,worldfirst.com
+DOMAIN-SUFFIX,worldfirst.com.cn
+DOMAIN-SUFFIX,wuchucloud.cn

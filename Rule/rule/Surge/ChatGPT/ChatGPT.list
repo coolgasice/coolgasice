@@ -1,9 +1,10 @@
 # NAME: ChatGPT
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-30 17:00:00
-# DOMAIN: 3
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 1
 # TOTAL: 3
-DOMAIN,ios.chat.openai.com
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,persistent.oaistatic.com
+DOMAIN-SUFFIX,openai.com

@@ -1,24 +1,48 @@
 # NAME: 微信
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-29 14:28:39
-# DOMAIN: 8
-# DOMAIN-SUFFIX: 9
-# TOTAL: 17
-DOMAIN,ali-sto-customer-app.oss-cn-shanghai.aliyuncs.com
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 31
+# TOTAL: 41
+DOMAIN,0d46239053a410b888d566a7ea0f0587.dlied1.cdntips.net
 DOMAIN,ap-guangzhou-fit.log.zhiyan.tencent-cloud.net
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
+DOMAIN,apd-pcdnwxstat.teg.tencent-cloud.net
+DOMAIN,applogin.kfcapp.cn
 DOMAIN,jiguang.coc.10086.cn
 DOMAIN,report-online.sh.wxgateway.com
-DOMAIN,static.gtimg.com
+DOMAIN,wss.im.qcloud.com
 DOMAIN,wx-channels-webrtc-dk.qlivecdn.com
 DOMAIN,wx-channels4-webrtc-dk.tcdnlive.com
+DOMAIN-SUFFIX,aliexpress.com
+DOMAIN-SUFFIX,cmbc.com.cn
+DOMAIN-SUFFIX,csrcbank.com
+DOMAIN-SUFFIX,digicert.cn
+DOMAIN-SUFFIX,digicert.com
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,hwwt8.com
+DOMAIN-SUFFIX,jparking.cn
+DOMAIN-SUFFIX,jslife.com.cn
+DOMAIN-SUFFIX,jsrxjt.com
+DOMAIN-SUFFIX,kfc.com.cn
+DOMAIN-SUFFIX,ksord.com
+DOMAIN-SUFFIX,ksosoft.com
+DOMAIN-SUFFIX,mxbc.net
+DOMAIN-SUFFIX,myapp.com
+DOMAIN-SUFFIX,njcb.com.cn
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,qq.com.cn
 DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,shujupie.com
+DOMAIN-SUFFIX,shyhhema.com
 DOMAIN-SUFFIX,sto.cn
+DOMAIN-SUFFIX,swiftpass.cn
 DOMAIN-SUFFIX,tencent.com
 DOMAIN-SUFFIX,wechatpay.cn
+DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,weixinbridge.com
+DOMAIN-SUFFIX,wps.cn
+DOMAIN-SUFFIX,yumchina.com

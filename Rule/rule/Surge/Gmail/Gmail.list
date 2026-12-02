@@ -1,14 +1,24 @@
 # NAME: Gmail
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-29 14:28:39
+# UPDATED: 2026-12-02 08:21:30
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 6
-# TOTAL: 7
+# DOMAIN-SUFFIX: 16
+# TOTAL: 17
 DOMAIN,cdn.ampproject.org
+DOMAIN-SUFFIX,accountcapabilities-pa.googleapis.com
+DOMAIN-SUFFIX,addons-pa.googleapis.com
+DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,meetings.googleapis.com
 DOMAIN-SUFFIX,notifications-pa.googleapis.com
+DOMAIN-SUFFIX,oauth2.googleapis.com
 DOMAIN-SUFFIX,oauthaccountmanager.googleapis.com
+DOMAIN-SUFFIX,ogads-pa.googleapis.com
 DOMAIN-SUFFIX,people-pa.googleapis.com
+DOMAIN-SUFFIX,peoplestack-pa.googleapis.com
+DOMAIN-SUFFIX,play.googleapis.com
+DOMAIN-SUFFIX,taskassist-pa.googleapis.com
 DOMAIN-SUFFIX,tasks-pa.googleapis.com

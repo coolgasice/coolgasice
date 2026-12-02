@@ -1,9 +1,11 @@
 # NAME: QQ音乐
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-29 14:28:39
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# TOTAL: 5
+DOMAIN,isure6-stream-qqmusic.a.bdycdn.cn
 DOMAIN-SUFFIX,gtimg.cn
 DOMAIN-SUFFIX,myapp.com
 DOMAIN-SUFFIX,qq.com

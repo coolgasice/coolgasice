@@ -1,21 +1,29 @@
 # NAME: GoogleChrome
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-29 14:28:39
+# UPDATED: 2026-12-02 08:21:30
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 13
-# TOTAL: 14
+# DOMAIN-SUFFIX: 21
+# TOTAL: 22
 DOMAIN,cdn.sapphire.microsoftapp.net
+DOMAIN-SUFFIX,701988.xyz
+DOMAIN-SUFFIX,altare.gg
+DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,clientservices.googleapis.com
 DOMAIN-SUFFIX,content-autofill.googleapis.com
 DOMAIN-SUFFIX,ddgksf2013.top
 DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,ip.me
+DOMAIN-SUFFIX,lxi.be
+DOMAIN-SUFFIX,merodeploy.com
 DOMAIN-SUFFIX,oauth2.googleapis.com
 DOMAIN-SUFFIX,optimizationguide-pa.googleapis.com
 DOMAIN-SUFFIX,pa.googleapis.com
 DOMAIN-SUFFIX,passwordsleakcheck-pa.googleapis.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,royat.io
+DOMAIN-SUFFIX,tierhive.com
 DOMAIN-SUFFIX,translate.googleapis.com
 DOMAIN-SUFFIX,update.googleapis.com
 DOMAIN-SUFFIX,www.googleapis.com

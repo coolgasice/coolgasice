@@ -1,0 +1,17 @@
+# NAME: Jetpac
+# AUTHOR: Rulify
+# REPO: https://github.com/coolgasice/coolgasice
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 6
+# TOTAL: 10
+DOMAIN,cdn.jsdelivr.net
+DOMAIN,jetpac.us.auth0.com
+DOMAIN,us.app.unleash-hosted.com
+DOMAIN,us.i.posthog.com
+DOMAIN-SUFFIX,appsflyersdk.com
+DOMAIN-SUFFIX,circles.life
+DOMAIN-SUFFIX,expo.dev
+DOMAIN-SUFFIX,grafana.net
+DOMAIN-SUFFIX,jetpacglobal.com
+DOMAIN-SUFFIX,moengage.com

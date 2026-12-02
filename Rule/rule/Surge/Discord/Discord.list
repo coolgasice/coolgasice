@@ -1,0 +1,11 @@
+# NAME: Discord
+# AUTHOR: Rulify
+# REPO: https://github.com/coolgasice/coolgasice
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+DOMAIN,cdn.discordapp.com
+DOMAIN-SUFFIX,appsflyersdk.com
+DOMAIN-SUFFIX,discord.com
+DOMAIN-SUFFIX,discord.gg

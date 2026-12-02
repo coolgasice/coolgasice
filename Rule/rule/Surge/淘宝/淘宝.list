@@ -1,11 +1,16 @@
 # NAME: 淘宝
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-30 17:00:00
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 3
-# TOTAL: 4
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 7
+# TOTAL: 9
 DOMAIN,a-rsc.elemecdn.com
+DOMAIN,ntp.ynuf.aliapp.org
 DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,ele.me
+DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,taobao.com

@@ -1,40 +1,50 @@
 # NAME: 抖音
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-30 17:00:00
-# DOMAIN: 9
-# DOMAIN-SUFFIX: 59
-# TOTAL: 68
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 11
+# DOMAIN-SUFFIX: 74
+# TOTAL: 85
+DOMAIN,220-177-175-9.bytefcdnrd.com
 DOMAIN,api.xsj.wasu.tv
-DOMAIN,e4c49c6a.z.123clouddrive.net
-DOMAIN,lf-cdn-tos.bytescm.com
+DOMAIN,lf-leads-fe-scm.bytecdn.com
+DOMAIN,lf-screencastcdn-tos.bdxiguastatic.com
 DOMAIN,lf-stapler.bytedcdn.com
+DOMAIN,lf1-cdn-tos.bytegoofy.com
 DOMAIN,lf3-config.bytetcc.com
 DOMAIN,lf3-ecom-toc.jinritemai.com
 DOMAIN,lf3-short.ibytedapm.com
 DOMAIN,sdktt.data.tianwenca.com
 DOMAIN,sf1-cdn-tos.toutiaostatic.com
 DOMAIN-SUFFIX,0kkkkkt.com
+DOMAIN-SUFFIX,123clouddrive.net
 DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,auraex.cn
 DOMAIN-SUFFIX,baike.com
 DOMAIN-SUFFIX,bdcgslb.com
+DOMAIN-SUFFIX,beta456.com
 DOMAIN-SUFFIX,bjmxy.net
 DOMAIN-SUFFIX,bvgtm.com
 DOMAIN-SUFFIX,bvmlt.top
 DOMAIN-SUFFIX,bytedance.com
 DOMAIN-SUFFIX,bytednsdoc.com
 DOMAIN-SUFFIX,byteeffecttos.com
+DOMAIN-SUFFIX,bytefae.com
 DOMAIN-SUFFIX,bytegecko.com
 DOMAIN-SUFFIX,bytehwm.com
 DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,bytemaimg.com
 DOMAIN-SUFFIX,bytemastatic.com
+DOMAIN-SUFFIX,bytescm.com
 DOMAIN-SUFFIX,bytetos.com
 DOMAIN-SUFFIX,chengzijianzhan.com
 DOMAIN-SUFFIX,cjjd14.com
+DOMAIN-SUFFIX,ctlcdn.net
 DOMAIN-SUFFIX,ctydoh.cn
+DOMAIN-SUFFIX,doupay.com
 DOMAIN-SUFFIX,douyin.com
 DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinliving.com
 DOMAIN-SUFFIX,douyinpic.com
 DOMAIN-SUFFIX,douyinstatic.com
 DOMAIN-SUFFIX,douyinvod.com
@@ -42,6 +52,7 @@ DOMAIN-SUFFIX,ecombdapi.com
 DOMAIN-SUFFIX,ecombdimg.com
 DOMAIN-SUFFIX,ecombdpage.com
 DOMAIN-SUFFIX,ecombdstatic.com
+DOMAIN-SUFFIX,ecombdvod.com
 DOMAIN-SUFFIX,feelgood.cn
 DOMAIN-SUFFIX,hbttl.cn
 DOMAIN-SUFFIX,huoshanimg.com
@@ -49,18 +60,22 @@ DOMAIN-SUFFIX,idouyinpic.com
 DOMAIN-SUFFIX,idouyinvod.com
 DOMAIN-SUFFIX,jomoxc.com
 DOMAIN-SUFFIX,jspcdn.cn
+DOMAIN-SUFFIX,jsszftj.cn
 DOMAIN-SUFFIX,ldhy.click
+DOMAIN-SUFFIX,livehwc4.com
 DOMAIN-SUFFIX,lyxen.cn
 DOMAIN-SUFFIX,manlaxycloud.com
 DOMAIN-SUFFIX,ndcpp.com
 DOMAIN-SUFFIX,novaloom.cn
+DOMAIN-SUFFIX,omnifly.cn
 DOMAIN-SUFFIX,pkoplink.com
 DOMAIN-SUFFIX,qiezibenpao.com
 DOMAIN-SUFFIX,qishui.com
-DOMAIN-SUFFIX,qrstuvwxyzab.com
 DOMAIN-SUFFIX,qtaeixd.com
+DOMAIN-SUFFIX,rjsth.uno
 DOMAIN-SUFFIX,shenzhyu.work
 DOMAIN-SUFFIX,sjxydc.com
+DOMAIN-SUFFIX,smtcdns.com
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,toutiaocloud.com
 DOMAIN-SUFFIX,toutiaocloud.net
@@ -70,6 +85,8 @@ DOMAIN-SUFFIX,wmzfylgdsz.com
 DOMAIN-SUFFIX,wtturl.cn
 DOMAIN-SUFFIX,wuchuyun.com
 DOMAIN-SUFFIX,xinqiucc.com
+DOMAIN-SUFFIX,ydycdn.cn
 DOMAIN-SUFFIX,ydycdn.com
 DOMAIN-SUFFIX,yingt.fun
 DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,zjcdn.com

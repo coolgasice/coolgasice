@@ -1,7 +1,8 @@
 # NAME: QQ
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-26 21:21:49
-# DOMAIN: 1
-# TOTAL: 1
-DOMAIN,appcfg.v.qq.com
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,weixin.com

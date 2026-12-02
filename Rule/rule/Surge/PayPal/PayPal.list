@@ -1,0 +1,12 @@
+# NAME: PayPal
+# AUTHOR: Rulify
+# REPO: https://github.com/coolgasice/coolgasice
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 4
+# TOTAL: 5
+DOMAIN,edge.paypal-ads.com
+DOMAIN-SUFFIX,datadome.co
+DOMAIN-SUFFIX,featureassets.org
+DOMAIN-SUFFIX,prodregistryv2.org
+DOMAIN-SUFFIX,securetheorem.com

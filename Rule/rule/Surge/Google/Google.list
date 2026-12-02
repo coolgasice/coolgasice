@@ -1,16 +1,26 @@
 # NAME: Google
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-30 17:00:00
-# DOMAIN-SUFFIX: 10
-# TOTAL: 10
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN-SUFFIX: 20
+# TOTAL: 20
+DOMAIN-SUFFIX,app-analytics-services.com
+DOMAIN-SUFFIX,content-autofill.googleapis.com
 DOMAIN-SUFFIX,discover-pa.googleapis.com
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,notifications-pa.googleapis.com
+DOMAIN-SUFFIX,oauth2.googleapis.com
+DOMAIN-SUFFIX,oauthaccountmanager.googleapis.com
 DOMAIN-SUFFIX,save-pa.googleapis.com
 DOMAIN-SUFFIX,searchlabspartnerservice-pa.googleapis.com
 DOMAIN-SUFFIX,searchnotifications-pa.googleapis.com
 DOMAIN-SUFFIX,signedoutstate-pa.googleapis.com
+DOMAIN-SUFFIX,translate.googleapis.com
+DOMAIN-SUFFIX,update.googleapis.com
+DOMAIN-SUFFIX,www.googleapis.com
 DOMAIN-SUFFIX,xga-serving-pa.googleapis.com
 DOMAIN-SUFFIX,xgapromomanager-pa.googleapis.com
+DOMAIN-SUFFIX,youtubei.googleapis.com

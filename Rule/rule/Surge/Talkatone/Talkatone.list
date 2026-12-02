@@ -1,7 +1,9 @@
 # NAME: Talkatone
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-10-30 17:00:22
+# UPDATED: 2026-12-02 08:21:30
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 1
-# TOTAL: 1
+# TOTAL: 2
+DOMAIN,content.cdn.personaly.bid
 DOMAIN-SUFFIX,app-ads-services.com
