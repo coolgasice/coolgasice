@@ -1,29 +1,37 @@
 # NAME: MuseFromMeta
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-12-02 08:21:30
+# UPDATED: 2026-12-17 11:13:13
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 20
-# TOTAL: 22
-DOMAIN,cdn4.telesco.pe
+# DOMAIN-SUFFIX: 28
+# TOTAL: 30
+DOMAIN,by-us-fmt-5-edge-7.bringyour.com
 DOMAIN,scontent-nrt6-1.cdninstagram.com
 DOMAIN-SUFFIX,agentrouter.org
+DOMAIN-SUFFIX,amazon.com
 DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,corporatetools.com
+DOMAIN-SUFFIX,enzonic.com
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,jetpacglobal.com
 DOMAIN-SUFFIX,lxi.be
+DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,northwestregisteredagent.com
 DOMAIN-SUFFIX,raw.githubusercontent.com
 DOMAIN-SUFFIX,royat.io
 DOMAIN-SUFFIX,systalink.com
 DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,tb.cn
 DOMAIN-SUFFIX,teleai.com.cn
 DOMAIN-SUFFIX,telegram.org
+DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,uberspace.de
 DOMAIN-SUFFIX,vpsding.com
+DOMAIN-SUFFIX,worldmonitor.app
 DOMAIN-SUFFIX,x.com

@@ -1,10 +1,10 @@
 # NAME: X前身为Twitter
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-12-02 08:21:30
+# UPDATED: 2026-12-17 11:13:13
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 11
-# TOTAL: 13
+# DOMAIN-SUFFIX: 13
+# TOTAL: 15
 DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,www.redditstatic.com
 DOMAIN-SUFFIX,app-analytics-services.com
@@ -13,6 +13,8 @@ DOMAIN-SUFFIX,geta.team
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,twitter.com

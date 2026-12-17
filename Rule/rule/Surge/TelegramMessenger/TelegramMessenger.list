@@ -1,10 +1,13 @@
 # NAME: TelegramMessenger
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-12-02 08:21:30
-# DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-17 11:13:13
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+DOMAIN-SUFFIX,alinkgram.com
+DOMAIN-SUFFIX,altery.com
 DOMAIN-SUFFIX,apiuno.com
 DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,giffgaff-china.com
 DOMAIN-SUFFIX,nodeseek.org
 DOMAIN-SUFFIX,yiove.com

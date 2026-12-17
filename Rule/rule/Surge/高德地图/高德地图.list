@@ -1,0 +1,11 @@
+# NAME: 高德地图
+# AUTHOR: Rulify
+# REPO: https://github.com/coolgasice/coolgasice
+# UPDATED: 2026-12-17 11:13:13
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 1
+# TOTAL: 4
+DOMAIN,gaode-acs.m.taobao.com
+DOMAIN,lnds.ossproxy.alibaba-inc.com
+DOMAIN,xpis-xcdn.youku.com
+DOMAIN-SUFFIX,amap.com

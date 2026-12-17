@@ -1,7 +1,9 @@
 # NAME: 中国电信
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-12-02 08:21:30
+# UPDATED: 2026-12-17 11:13:13
 # DOMAIN: 1
-# TOTAL: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
 DOMAIN,appgologin.189.cn
+DOMAIN-SUFFIX,js118114.com

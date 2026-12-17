@@ -1,0 +1,14 @@
+# NAME: Messenger
+# AUTHOR: Rulify
+# REPO: https://github.com/coolgasice/coolgasice
+# UPDATED: 2026-12-17 11:13:13
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 6
+# TOTAL: 7
+DOMAIN,static.cdninstagram.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,muse.ai

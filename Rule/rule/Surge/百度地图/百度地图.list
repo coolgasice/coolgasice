@@ -1,12 +1,13 @@
 # NAME: 百度地图
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-12-02 08:21:30
-# DOMAIN: 3
+# UPDATED: 2026-12-17 11:13:13
+# DOMAIN: 4
 # DOMAIN-SUFFIX: 2
-# TOTAL: 5
+# TOTAL: 6
 DOMAIN,lbsnavi.cdn.bcebos.com
 DOMAIN,map-mobile-lbsapp.cdn.bcebos.com
+DOMAIN,map-mobile-resource.cdn.bcebos.com
 DOMAIN,traffic-information-share.bj.bcebos.com
 DOMAIN-SUFFIX,baidu.com
 DOMAIN-SUFFIX,bdimg.com

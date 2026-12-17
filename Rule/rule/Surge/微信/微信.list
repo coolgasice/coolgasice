@@ -1,20 +1,24 @@
 # NAME: 微信
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-12-02 08:21:30
-# DOMAIN: 10
-# DOMAIN-SUFFIX: 31
-# TOTAL: 41
+# UPDATED: 2026-12-17 11:13:13
+# DOMAIN: 13
+# DOMAIN-SUFFIX: 43
+# TOTAL: 56
 DOMAIN,0d46239053a410b888d566a7ea0f0587.dlied1.cdntips.net
 DOMAIN,ap-guangzhou-fit.log.zhiyan.tencent-cloud.net
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
 DOMAIN,apd-pcdnwxstat.teg.tencent-cloud.net
 DOMAIN,applogin.kfcapp.cn
+DOMAIN,edge.log.zhiyan.tencent-cloud.net
+DOMAIN,fe-static.ima.myqcloud.com
 DOMAIN,jiguang.coc.10086.cn
+DOMAIN,mix.med.gzhc365.com
 DOMAIN,report-online.sh.wxgateway.com
 DOMAIN,wss.im.qcloud.com
-DOMAIN,wx-channels-webrtc-dk.qlivecdn.com
+DOMAIN,www.ih.njglyy.com
 DOMAIN,wx-channels4-webrtc-dk.tcdnlive.com
+DOMAIN-SUFFIX,4pyun.com
 DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,cmbc.com.cn
 DOMAIN-SUFFIX,csrcbank.com
@@ -25,24 +29,35 @@ DOMAIN-SUFFIX,hwwt8.com
 DOMAIN-SUFFIX,jparking.cn
 DOMAIN-SUFFIX,jslife.com.cn
 DOMAIN-SUFFIX,jsrxjt.com
+DOMAIN-SUFFIX,keytop.cn
 DOMAIN-SUFFIX,kfc.com.cn
 DOMAIN-SUFFIX,ksord.com
 DOMAIN-SUFFIX,ksosoft.com
 DOMAIN-SUFFIX,mxbc.net
 DOMAIN-SUFFIX,myapp.com
+DOMAIN-SUFFIX,netease.im
 DOMAIN-SUFFIX,njcb.com.cn
+DOMAIN-SUFFIX,njpkzyy.com
+DOMAIN-SUFFIX,njskqyy.cn
+DOMAIN-SUFFIX,njsqxqyy.cn
+DOMAIN-SUFFIX,njyb.org.cn
+DOMAIN-SUFFIX,njzdyy.com
+DOMAIN-SUFFIX,qlivecdn.com
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,qq.com.cn
 DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,sf-express.com
 DOMAIN-SUFFIX,shujupie.com
 DOMAIN-SUFFIX,shyhhema.com
 DOMAIN-SUFFIX,sto.cn
 DOMAIN-SUFFIX,swiftpass.cn
 DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,tengmed.com
 DOMAIN-SUFFIX,wechatpay.cn
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,weixinbridge.com
 DOMAIN-SUFFIX,wps.cn
 DOMAIN-SUFFIX,yumchina.com
+DOMAIN-SUFFIX,ztejsapp.cn

@@ -1,10 +1,10 @@
 # NAME: 抖音
 # AUTHOR: Rulify
 # REPO: https://github.com/coolgasice/coolgasice
-# UPDATED: 2026-12-02 08:21:30
-# DOMAIN: 11
-# DOMAIN-SUFFIX: 74
-# TOTAL: 85
+# UPDATED: 2026-12-17 11:13:13
+# DOMAIN: 12
+# DOMAIN-SUFFIX: 80
+# TOTAL: 92
 DOMAIN,220-177-175-9.bytefcdnrd.com
 DOMAIN,api.xsj.wasu.tv
 DOMAIN,lf-leads-fe-scm.bytecdn.com
@@ -12,13 +12,15 @@ DOMAIN,lf-screencastcdn-tos.bdxiguastatic.com
 DOMAIN,lf-stapler.bytedcdn.com
 DOMAIN,lf1-cdn-tos.bytegoofy.com
 DOMAIN,lf3-config.bytetcc.com
-DOMAIN,lf3-ecom-toc.jinritemai.com
 DOMAIN,lf3-short.ibytedapm.com
+DOMAIN,lf9-static.semi.design
 DOMAIN,sdktt.data.tianwenca.com
 DOMAIN,sf1-cdn-tos.toutiaostatic.com
+DOMAIN,xc-redirect-opencdn-g.a.bdycdn.cn
 DOMAIN-SUFFIX,0kkkkkt.com
 DOMAIN-SUFFIX,123clouddrive.net
 DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,ankltoken.com
 DOMAIN-SUFFIX,auraex.cn
 DOMAIN-SUFFIX,baike.com
 DOMAIN-SUFFIX,bdcgslb.com
@@ -54,10 +56,13 @@ DOMAIN-SUFFIX,ecombdpage.com
 DOMAIN-SUFFIX,ecombdstatic.com
 DOMAIN-SUFFIX,ecombdvod.com
 DOMAIN-SUFFIX,feelgood.cn
+DOMAIN-SUFFIX,fluxio.cn
+DOMAIN-SUFFIX,gxcould.com
 DOMAIN-SUFFIX,hbttl.cn
 DOMAIN-SUFFIX,huoshanimg.com
 DOMAIN-SUFFIX,idouyinpic.com
 DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,jinritemai.com
 DOMAIN-SUFFIX,jomoxc.com
 DOMAIN-SUFFIX,jspcdn.cn
 DOMAIN-SUFFIX,jsszftj.cn
@@ -77,9 +82,11 @@ DOMAIN-SUFFIX,shenzhyu.work
 DOMAIN-SUFFIX,sjxydc.com
 DOMAIN-SUFFIX,smtcdns.com
 DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,toutiao.com
 DOMAIN-SUFFIX,toutiaocloud.com
 DOMAIN-SUFFIX,toutiaocloud.net
 DOMAIN-SUFFIX,ugsdk.cn
+DOMAIN-SUFFIX,ugurl.cn
 DOMAIN-SUFFIX,vegslb.com
 DOMAIN-SUFFIX,wmzfylgdsz.com
 DOMAIN-SUFFIX,wtturl.cn
