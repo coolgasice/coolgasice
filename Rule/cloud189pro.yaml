@@ -1,0 +1,12 @@
+# cloud189pro (CAS) 直连规则 - Egern
+# 导入时策略选 DIRECT，并排除 MITM 解密
+# 必须: 189.cn / 21cn.com (天翼本体)
+# 可选: 国内通知类
+# 不要直连: TMDB / Telegram / OpenAI (走代理)
+domain_suffix_set:
+  - 189.cn
+  - 21cn.com
+  - wxpusher.zjiecode.com
+  - pushplus.plus
+  - qyapi.weixin.qq.com
+  - open.feishu.cn
