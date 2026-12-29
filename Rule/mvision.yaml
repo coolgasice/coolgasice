@@ -1,0 +1,6 @@
+# mvision 直连规则 - Egern
+# 导入时策略选 DIRECT
+domain_suffix_set:
+  - mjsj.top
+  - gdzhimou.com
+  
